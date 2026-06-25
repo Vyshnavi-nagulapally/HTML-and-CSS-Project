@@ -4,35 +4,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Colorlib</title>
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-    <header>
+    <header id="home">
         <div class="main">
 
             <div class="left">
                 <h1>Skillhunt</h1>
             </div>
             <div class="middle">
-                <span>Home</span>
-                <span>Browse Jobs</span>
-                <span>Candidates</span>
-                <span>Blog</span>
-                <span>Contact</span>
+                <a href="index.html">Home</a>
+                <a href="browse.html">Browse Jobs</a>
+                <a href="candidates.html">Candidates</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
             </div>
 
             <div class="right">
-                <button class="btn1">Post a Job</button>
-                <button class="btn2">Want a Job</button>
+                <a href="postjob.html">
+                    <button class="btn1">Post a Job</button>
+                </a>
+                <a href="wantjob.html">
+                    <button class="btn2">Want a Job</button>
+                </a>
             </div>
 
 
         </div>
         <div class="para">
-            <p>Find Job, Employment, and Career Opportunities</p>
+            <p>
+                Find Job, Employment, and Career Opportunities
+            </p>
             <div class="para2">
                 <h1>The Eassiest Way to Get Your New Job</h1>
             </div>
@@ -64,14 +70,12 @@
                     <button>Find a Candidate</button>
                 </div>
 
-                <div class="search-box">
+                <div class="search-box animate-search">
 
                     <input type="text" placeholder="eg. Graphic Web Developer">
 
                     <select>
                         <option>Category</option>
-                        <option>Developer</option>
-                        <option>Designer</option>
                     </select>
 
                     <input type="text" placeholder="Location">
@@ -233,7 +237,7 @@
                 </div>
 
             </section>
-            <section class="jobs-section">
+            <section id="jobs" class="jobs-section">
 
                 <div class="jobs-left">
 
@@ -496,11 +500,11 @@
         <span></span>
         <span></span>
         <span></span>
-        <span></span>
+        <span></span>   
     </div> -->
 
             </section>
-            <section class="candidates-section">
+            <section id="candidates" class="candidates-section">
 
                 <p class="candidate-subtitle">CANDIDATES</p>
                 <h2 class="candidate-title">Latest Candidates</h2>
@@ -538,14 +542,8 @@
                     </div>
 
                 </div>
-
-                <!-- <div class="candidate-dots">
-        <span class="dot active-dot"></span>
-        <span class="dot"></span>
-    </div> -->
-
             </section>
-            <section class="blog-section">
+            <section id="blog" class="blog-section">
 
                 <p class="blog-subtitle">OUR BLOG</p>
                 <h2 class="blog-title">Recent Blog</h2>
